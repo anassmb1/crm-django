@@ -11,7 +11,7 @@ TEMPLATES_DIR = BASE_DIR/ 'crm'/ 'Templates'
 # See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.environ["SECRET_KEY"]
+SECRET_KEY = "1u$xk*6p9cjdg%*4)=g0&@i=&vg%pzbg-s-jdhum+#kjw%wqrx"
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True

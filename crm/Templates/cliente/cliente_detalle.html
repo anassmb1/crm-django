@@ -36,6 +36,7 @@
             </div>
             <hr>
             <p class="mb-3"><strong>Notas:</strong> {{ interaccion.notas }}</p>
+            <a href="{% url 'editar_interaccion' interaccion.pk %}" class="btn btn-primary me-2">Editar interacción</a>
             <a href="{% url 'borrar_interaccion' interaccion.pk %}" class="btn btn-danger">Borrar interacción</a>
         </div>
     </div>

@@ -19,5 +19,6 @@ urlpatterns = [
     path('empresas_editar/<pk>/', EditarEmpresaView.as_view(), name="editar_empresa"),
     path('empresas_borrar/<pk>/', BorrarEmpresaView.as_view(), name="borrar_empresa"),
     path('clientes/<pk>/interaccion/crear', CrearInteraccionView.as_view(), name="crear_interaccion"),
+    path('interaccion_editar/<pk>/', EditarInteraccionView.as_view(), name="editar_interaccion"),
     path('interacciones/<pk>/borrar', BorrarInteraccionView.as_view(), name="borrar_interaccion"),
 ]

@@ -200,6 +200,19 @@ class CrearInteraccionView(CreateView):
 
     def get_success_url(self):
         return reverse('detalle_cliente', kwargs={'pk' : self.object.cliente.pk})
+    
+@method_decorator(login_required, name='dispatch')
+class EditarInteraccionView(UpdateView):
+    model = Interaccion
+    template_name = "interaccion/interaccion_editar.html"
+    form_class = InteraccionForm
+    
+    def get_success_url(self):
+        return reverse('detalle_cliente', kwargs={'pk' : self.object.cliente.pk})
+    
+    def form_valid(self, form):
+        messages.add_message(self.request, messages.SUCCESS, "Cambios guardados correctamente")
+        return super(EditarInteraccionView, self).form_valid(form)
 
 @method_decorator(login_required, name='dispatch')    
 class BorrarInteraccionView(DeleteView):
