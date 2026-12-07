@@ -107,7 +107,7 @@ class CrearClienteView(CreateView):
 
     def form_valid(self, form):
         messages.add_message(self.request, messages.SUCCESS, "Nuevo cliente creado")
-        return super(DetalleClienteView, self).form_valid(form)
+        return super(CrearClienteView, self).form_valid(form)
 
 @method_decorator(login_required, name='dispatch')
 class EditarClienteView(UpdateView):
